@@ -1,0 +1,12 @@
+.container {
+    display: flex;
+    gap: 10px;
+}
+
+.box {
+    height: 80px;
+    width: 120px;
+    border: 9px solid purple;
+    text-align: center;
+    padding-top: 20px;
+}
