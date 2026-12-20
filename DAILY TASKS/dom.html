@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=\, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<link rel="stylesheet" href="dom.css">
+<body>
+    <form>
+        <div id="form">
+        <label>Emp_Id</label>
+        <input type="text" id="empid">
+        <br>
+        <br>
+        <label>Name</label>
+        <input type="text" id="name">
+        <br>
+        <br>
+        <label>Email</label>
+        <input type="email" id="email">
+        <br>
+        <br>
+          <label for="Qualification" id="selectquali">Select Qualification:</label>
+         <select id="course" name="course">
+    <option value="Btech">Btech</option>
+    <option value="Mtech">MTech</option>
+    <option value="MCA">MCA</option>
+  </select>
+  <br>
+  <br>
+  <button id="btn" type="button">
+    <div id="icon">+</div>
+    <div>Add Employee</div>
+    
+  </button>
+  </div>
+    </form>
+    <br><br>
+      <p>Employee Array</p>
+      <div id="employeeData"></div>
+      <br><br>
+        <p>Employee Details</p>
+
+    <table border="1" cellpadding="10">
+        <thead>
+            <tr>
+                <th>Emp ID</th>
+                <th>Name</th>
+                <th>Email</th>
+                <th>Qualification</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+        <tbody id="employeeTable"></tbody>
+    </table>
+
+    <script src="dom.js"></script>
+</body>
+</html>

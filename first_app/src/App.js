@@ -74,7 +74,7 @@ function App() {
       {/* <Child/>
       <Parent/> */}
       <Employee/>
-      <Employee2/>
+      {/* <Employee2/> */}
       
     </div>
   );

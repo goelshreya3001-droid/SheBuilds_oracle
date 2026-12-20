@@ -1,5 +1,8 @@
-.d{
-    height:150px;
-    width:200px;
-    border:1px solid blue;
+.d {
+    min-height: 150px;
+    width: 200px;
+    border: 1px solid blue;
+    margin-top: 10px;
+    padding: 10px;
+    margin:50%;
 }
